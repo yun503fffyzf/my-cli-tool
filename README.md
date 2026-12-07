@@ -1,42 +1,31 @@
 # my-cli-tool
 
-一个使用 Node.js + TypeScript 构建的命令行工具脚手架。
+一个命令行工具的多语言实现示例，提供 Node.js + TypeScript、Python、Go 三个版本，功能一致（`--help`、`--version`、`--name`）。
 
-## 环境要求
+## 目录结构
 
-- Node.js >= 18
-- npm（或 pnpm / yarn）
+```
+.
+├── src/              # Node.js + TypeScript 实现（根目录）
+│   └── index.ts
+├── python/           # Python 实现（标准库 argparse）
+│   └── main.py
+├── go/               # Go 实现（标准库 flag）
+│   └── main.go
+├── package.json
+├── tsconfig.json
+└── .gitignore
+```
 
-## 快速开始
+## Node.js + TypeScript
 
-安装依赖：
+环境要求 Node.js >= 18。
 
 ```bash
 npm install
-```
-
-开发模式运行（无需编译）：
-
-```bash
 npm run dev -- --name world
-```
-
-编译：
-
-```bash
 npm run build
-```
-
-运行编译产物：
-
-```bash
 npm start -- --help
-```
-
-## 用法
-
-```bash
-my-cli [options]
 ```
 
 | 选项 | 说明 |
@@ -45,16 +34,13 @@ my-cli [options]
 | `-v, --version` | 显示版本号 |
 | `--name <n>` | 指定问候对象，默认 `world` |
 
-## 项目结构
+## Python
 
-```
-.
-├── src/
-│   └── index.ts      # CLI 入口
-├── package.json
-├── tsconfig.json
-└── .gitignore
-```
+见 [python/README.md](python/README.md)，仅依赖标准库。
+
+## Go
+
+见 [go/README.md](go/README.md)，仅依赖标准库。
 
 ## License
 
